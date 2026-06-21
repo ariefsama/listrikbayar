@@ -1,0 +1,24 @@
+{
+    "name": "arief/listrikbayar",
+    "description": "Aplikasi pembayaran listrik berbasis PHP",
+    "type": "project",
+    "authors": [
+      {
+        "name": "Arief_sama",
+        "email": "muhariffi@gmail.com"
+      }
+    ],
+    "require": {
+      "dompdf/dompdf": "^3.1",
+      "phpoffice/phpspreadsheet": "^4.4",
+        "phpdocumentor/shim": "^3.8"
+    },
+    "require-dev": {
+      "phpdocumentor/phpdocumentor":"^3.8"
+    },
+    "config": {
+        "allow-plugins": {
+            "phpdocumentor/shim": true
+        }
+    }
+}
